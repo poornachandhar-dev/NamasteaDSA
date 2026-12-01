@@ -216,23 +216,64 @@
 
 
 
-function reversestring(S){
+// function reversestring(S){
 
-    let length = S.length
-    let halflength = Math.floor(length/2)
-    for(let i=0; i<halflength;i++){
-        let temp = S[i]
-        S[i] = S[length-1-i]
-        S[length-1-i] = temp
+//     let length = S.length
+//     let halflength = Math.floor(length/2)
+//     for(let i=0; i<halflength;i++){
+//         let temp = S[i]
+//         S[i] = S[length-1-i]
+//         S[length-1-i] = temp
+//     }
+//     return S
+// }
+
+// let S = ["h","e","l","l","o"]
+
+// let result = reversestring(S)
+// console.log(result)
+
+
+// function reverseString(S) {
+//     let arr = S.split("");
+    
+
+//     let length = arr.length;
+//     let halfLength = Math.floor(length / 2);
+
+//     for (let i = 0; i < halfLength; i++) {
+//         let temp = arr[i];
+//         arr[i] = arr[length - 1 - i];
+//         arr[length - 1 - i] = temp;
+//     }
+//     console.log(arr)
+//     return arr.join("");
+// }
+
+// let S = "hello";
+
+// let result = reverseString(S);
+// console.log(result); 
+
+
+function buyandsellstack(prices){
+
+    let min = prices[0]
+    let maxprofit = 0
+    for(let i=1 ; i<prices.length;i++){
+        if(prices[i]-min > maxprofit){
+            maxprofit = prices[i]-min
+        }
+        if(prices[i] < min){
+            min = prices[i]
+        }
     }
-    return S
+    return maxprofit
 }
 
 
 
 
-
-let S = ["h","e","l","l","o"]
-
-let result = reversestring(S)
+let prices = [1, 3, 5, 7, 2, 8, 10]
+let result = buyandsellstack(prices)
 console.log(result)
