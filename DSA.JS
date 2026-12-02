@@ -256,24 +256,47 @@
 // console.log(result); 
 
 
-function buyandsellstack(prices){
+// function buyandsellstack(prices){
 
-    let min = prices[0]
-    let maxprofit = 0
-    for(let i=1 ; i<prices.length;i++){
-        if(prices[i]-min > maxprofit){
-            maxprofit = prices[i]-min
-        }
-        if(prices[i] < min){
-            min = prices[i]
+//     let min = prices[0]
+//     let maxprofit = 0
+//     for(let i=1 ; i<prices.length;i++){
+//         if(prices[i]-min > maxprofit){
+//             maxprofit = prices[i]-min
+//         }
+//         if(prices[i] < min){
+//             min = prices[i]
+//         }
+//     }
+//     return maxprofit
+// }
+
+
+
+
+// let prices = [1, 3, 5, 7, 2, 8, 10]
+// let result = buyandsellstack(prices)
+// console.log(result)
+
+
+
+
+function moveZeros(nums){
+    let x=0
+    for(let i=0; i<nums.length; i++){
+        if(nums[i] !== 0){
+            nums[x] = nums[i]
+            x++
         }
     }
-    return maxprofit
+    for(let i=x;i<nums.length;i++){
+        nums[i] = 0
+    }
+
+    return nums
 }
 
 
-
-
-let prices = [1, 3, 5, 7, 2, 8, 10]
-let result = buyandsellstack(prices)
+let nums = [0, 1, 0, 3, 12]
+let result = moveZeros(nums)
 console.log(result)

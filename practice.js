@@ -47,20 +47,76 @@
 // x();
 
 
-function x() {
-    for(var i =1; i<=5; i++){
+// function x() {
+//     for(var i =1; i<=5; i++){
 
-        function close(x){
-            setTimeout(function(){
-                console.log(x)
-            }, x*1000);
-        }
-        close(i);
+//         function close(x){
+//             setTimeout(function(){
+//                 console.log(x)
+//             }, x*1000);
+//         }
+//         close(i);
+//     }
+
+//     console.log("Namstea")
+// }
+// x();
+
+
+
+// function outest(){
+//     var c = 20;
+//     function outer(b){
+
+//         function inner(){
+//             console.log(a,b,c)
+
+//         }
+//         let a = 10;
+//         return inner;
+//     }
+//     return outer;
+// }
+
+// var close = (outest())("helloworld")
+// close();
+
+
+
+
+// function counter (){
+
+//     var count=0
+//     return function incrementCounter(){
+//         count++
+//         console.log(count)
+//     }
+// }
+
+// var counter1 = counter()
+// counter1()
+// counter1()
+
+function counter(){
+    var count = 0;
+    this.incrementcounter = function(){
+        count++;
+        console.log(count)
     }
-
-    console.log("Namstea")
+    this.decrementcounter = function(){
+        count--;
+        console.log(count);
+    }
 }
-x();
+
+var counter1 = new counter();
+counter1.incrementcounter();
+counter1.incrementcounter();
+counter1.decrementcounter();
+
+
+
+
 
 
 
