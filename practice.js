@@ -97,22 +97,83 @@
 // counter1()
 // counter1()
 
-function counter(){
-    var count = 0;
-    this.incrementcounter = function(){
-        count++;
-        console.log(count)
-    }
-    this.decrementcounter = function(){
-        count--;
-        console.log(count);
+// function counter(){
+//     var count = 0;
+//     this.incrementcounter = function(){
+//         count++;
+//         console.log(count)
+//     }
+//     this.decrementcounter = function(){
+//         count--;
+//         console.log(count);
+//     }
+// }
+
+// var counter1 = new counter();
+// counter1.incrementcounter();
+// counter1.incrementcounter();
+// counter1.decrementcounter();
+
+
+
+// Function without a name is called Anonymous Function 
+
+//1) Function statement 
+
+function a(){
+    console.log("a called");
+}
+
+a()
+
+// 2) Function Expression 
+
+var b = function (){
+    console.log("b called")
+}
+b()
+
+var b = function(p){
+    console.log(p)
+}
+
+function xyz(){
+
+}
+
+b(xyz);
+
+// Named function Expression 
+
+var b = function xyz(){
+    console.log("b called")
+}
+
+b()
+
+
+//First class Functions
+
+// ->  Ability to use Functions as values is known as First class Functions or we can return a function
+
+
+var b = function(param1){
+    console.log(param1)
+}
+
+b(function(){
+
+});
+
+
+var b = function (par1){
+    return function(){
+
     }
 }
 
-var counter1 = new counter();
-counter1.incrementcounter();
-counter1.incrementcounter();
-counter1.decrementcounter();
+var ans=b();
+console.log(ans)
 
 
 
