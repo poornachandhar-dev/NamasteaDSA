@@ -281,22 +281,47 @@
 
 
 
-function moveZeros(nums){
-    let x=0
-    for(let i=0; i<nums.length; i++){
-        if(nums[i] !== 0){
-            nums[x] = nums[i]
-            x++
+// function moveZeros(nums){
+//     let x=0
+//     for(let i=0; i<nums.length; i++){
+//         if(nums[i] !== 0){
+//             nums[x] = nums[i]
+//             x++
+//         }
+//     }
+//     for(let i=x;i<nums.length;i++){
+//         nums[i] = 0
+//     }
+
+//     return nums
+// }
+
+
+// let nums = [0, 1, 0, 3, 12]
+// let result = moveZeros(nums)
+// console.log(result)
+
+
+
+function max_consequtive_onces(nums){
+
+    let currcount = 0
+    let maxcount = 0
+    for(let i=0;i<nums.length;i++){
+
+        if(nums[i] == 1){
+            currcount++
+        }
+        else{
+            maxcount = Math.max(currcount,maxcount)
+            currcount =0
         }
     }
-    for(let i=x;i<nums.length;i++){
-        nums[i] = 0
-    }
 
-    return nums
+    return Math.max(currcount,maxcount)
+
 }
 
-
-let nums = [0, 1, 0, 3, 12]
-let result = moveZeros(nums)
+let nums = [1, 1, 0, 1, 1, 1]
+let result = max_consequtive_onces(nums)
 console.log(result)

@@ -478,9 +478,6 @@
 
 
 // // max consequtive onces 
-
-
-
 // function max_consequtive_onces(nums) {
 //     let curcount = 0
 //     let maxcount = 0
