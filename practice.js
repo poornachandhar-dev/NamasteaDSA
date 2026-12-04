@@ -157,23 +157,31 @@ b()
 // ->  Ability to use Functions as values is known as First class Functions or we can return a function
 
 
-var b = function(param1){
-    console.log(param1)
-}
+// var b = function(param1){
+//     console.log(param1)
+// }
 
-b(function(){
+// b(function(){
 
-});
+// });
 
 
-var b = function (par1){
-    return function(){
+// var b = function (par1){
+//     return function(){
 
-    }
-}
+//     }
+// }
 
-var ans=b();
-console.log(ans)
+// var ans=b();
+// console.log(ans)
+
+
+
+
+
+
+
+
 
 
 

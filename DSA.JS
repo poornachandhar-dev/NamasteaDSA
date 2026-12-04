@@ -303,25 +303,45 @@
 
 
 
-function max_consequtive_onces(nums){
+// function max_consequtive_onces(nums){
 
-    let currcount = 0
-    let maxcount = 0
-    for(let i=0;i<nums.length;i++){
+//     let currcount = 0
+//     let maxcount = 0
+//     for(let i=0;i<nums.length;i++){
 
-        if(nums[i] == 1){
-            currcount++
-        }
-        else{
-            maxcount = Math.max(currcount,maxcount)
-            currcount =0
-        }
+//         if(nums[i] == 1){
+//             currcount++
+//         }
+//         else{
+//             maxcount = Math.max(currcount,maxcount)
+//             currcount =0
+//         }
+//     }
+
+//     return Math.max(currcount,maxcount)
+
+// }
+
+// let nums = [1, 1, 0, 1, 1, 1]
+// let result = max_consequtive_onces(nums)
+// console.log(result)
+
+
+
+function missingnumber(nums){
+    let n = nums.length
+    let total_sum = n*(n+1)/2
+    
+
+    let partialsum = 0
+    for(let i=0; i<n;i++){
+        partialsum=partialsum+nums[i]
     }
 
-    return Math.max(currcount,maxcount)
+    return total_sum - partialsum
 
 }
 
-let nums = [1, 1, 0, 1, 1, 1]
-let result = max_consequtive_onces(nums)
+let nums = [9, 6, 4, 2, 3, 5, 7, 0, 1]
+let result = missingnumber(nums)
 console.log(result)
