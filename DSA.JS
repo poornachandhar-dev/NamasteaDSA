@@ -328,20 +328,44 @@
 
 
 
-function missingnumber(nums){
-    let n = nums.length
-    let total_sum = n*(n+1)/2
+// function missingnumber(nums){
+//     let n = nums.length
+//     let total_sum = n*(n+1)/2
     
 
-    let partialsum = 0
-    for(let i=0; i<n;i++){
-        partialsum=partialsum+nums[i]
+//     let partialsum = 0
+//     for(let i=0; i<n;i++){
+//         partialsum=partialsum+nums[i]
+//     }
+
+//     return total_sum - partialsum
+
+// }
+
+// let nums = [9, 6, 4, 2, 3, 5, 7, 0, 1]
+// let result = missingnumber(nums)
+// console.log(result)
+
+function singlenumber(nums){
+
+    let hash = {}
+    for(let i=0; i<nums.length; i++){
+        if(!hash[nums[i]]){
+            hash[nums[i]] = 1
+        }
+        else{
+            hash[nums[i]]++
+        }
     }
 
-    return total_sum - partialsum
+    for(let i=0;i<nums.length;i++){
+        if(hash[nums[i]] == 1){
+            return nums[i]
+        }
+    }
 
 }
 
-let nums = [9, 6, 4, 2, 3, 5, 7, 0, 1]
-let result = missingnumber(nums)
+let nums = [4,1,2,1,2]
+let result = singlenumber(nums)
 console.log(result)
