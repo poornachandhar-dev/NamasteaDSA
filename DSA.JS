@@ -346,26 +346,56 @@
 // let result = missingnumber(nums)
 // console.log(result)
 
-function singlenumber(nums){
+// function singlenumber(nums){
 
-    let hash = {}
-    for(let i=0; i<nums.length; i++){
-        if(!hash[nums[i]]){
-            hash[nums[i]] = 1
-        }
-        else{
-            hash[nums[i]]++
-        }
-    }
+//     let hash = {}
+//     for(let i=0; i<nums.length; i++){
+//         if(!hash[nums[i]]){
+//             hash[nums[i]] = 1
+//         }
+//         else{
+//             hash[nums[i]]++
+//         }
+//     }
 
-    for(let i=0;i<nums.length;i++){
-        if(hash[nums[i]] == 1){
-            return nums[i]
-        }
-    }
+//     for(let i=0;i<nums.length;i++){
+//         if(hash[nums[i]] == 1){
+//             return nums[i]
+//         }
+//     }
 
+// }
+// let nums = [4,1,2,1,2]
+// let result = singlenumber(nums)
+// console.log(result)
+
+// function singlenumber(nums){
+
+//     let xor = 0
+
+//     for(let i=0;i<nums.length;i++){
+
+//         xor = xor^nums[i]
+//     }
+//     return xor 
+
+// }
+
+
+// let nums = [4,1,2,1,2]
+// let result = singlenumber(nums)
+// console.log(result)
+
+
+//Fibonacci sequence
+
+
+var fib = function(n){
+
+    if(n<=1) return n;
+
+    return fib(n-1)+fib(n-2)
 }
 
-let nums = [4,1,2,1,2]
-let result = singlenumber(nums)
-console.log(result)
+let ans = fib(10)
+console.log(ans)
