@@ -390,12 +390,31 @@
 //Fibonacci sequence
 
 
-var fib = function(n){
+// var fib = function(n){
 
-    if(n<=1) return n;
+//     if(n<=1) return n;
 
-    return fib(n-1)+fib(n-2)
+//     return fib(n-1)+fib(n-2)
+// }
+
+// let ans = fib(10)
+// console.log(ans)
+
+
+
+function linearSearch(arr, target){
+
+    for(let i=0; i<arr.length; i++){
+
+        if(arr[i] == target){
+
+            return i
+        }
+    }
+    return -1 
 }
 
-let ans = fib(10)
-console.log(ans)
+
+let arr= [4,9,1,0,2,3]
+let result = linearSearch(arr, 0)
+console.log(result)

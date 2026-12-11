@@ -593,8 +593,6 @@
 // }
 
 
-
-
 // let result = linearSearch(arr , 0)
 // console.log(result)
 
