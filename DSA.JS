@@ -402,19 +402,52 @@
 
 
 
-function linearSearch(arr, target){
+// function linearSearch(arr, target){
 
-    for(let i=0; i<arr.length; i++){
+//     for(let i=0; i<arr.length; i++){
 
-        if(arr[i] == target){
+//         if(arr[i] == target){
 
-            return i
-        }
+//             return i
+//         }
+//     }
+//     return -1 
+// }
+
+
+// let arr= [4,9,1,0,2,3]
+// let result = linearSearch(arr, 0)
+// console.log(result)
+
+
+
+let nums = [-1,0,3,5,9,12]
+
+let target = 9
+
+let left = 0
+
+let right = nums.length - 1
+let result = -1;
+
+while(right >= left){
+
+    let middle = Math.floor((left+right)/2)
+
+    if(target == nums[middle]){
+        result = middle;
+        break;
+
+
     }
-    return -1 
+    else if (target < nums[middle]){
+
+        right = middle-1
+    }
+
+    else{
+        left = middle+1
+    }
 }
 
-
-let arr= [4,9,1,0,2,3]
-let result = linearSearch(arr, 0)
 console.log(result)

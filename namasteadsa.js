@@ -609,7 +609,7 @@
 
 // let target = 9
 
-// let left =0 
+// let left = 0 
 
 // let right = nums.length-1
 
