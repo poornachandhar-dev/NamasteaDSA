@@ -476,27 +476,56 @@
 // console.log(result)
 
 
-function selectionSort(a){
+// function selectionSort(a){
 
+//     let n = a.length
+//     for(let i=0;i<n;i++){
+//         let min = i
+//         for(let j=i;j<n;j++){
+//             if(a[j]<a[min]){
+//                 min=j
+//             }
+//         }
+//         let temp = a[i]
+//         a[i] = a[min]
+//         a[min] = temp
+//     }
+
+//     return arr
+// }
+
+// let arr = [7,1,5,4,3,2]
+
+// let result = selectionSort(arr)
+// console.log(result)
+
+let arr = [7,1,5,0,4,3,2]
+
+function insertionsort(a){
     let n = a.length
-    for(let i=0;i<n;i++){
-        let min = i
-        for(let j=i;j<n;j++){
-            if(a[j]<a[min]){
-                min=j
-            }
+
+    for(let i=0;i<n; i++){
+
+        let curr = a[i];
+        let prev = i-1
+
+        while(a[prev] > curr &&  prev >=0 ){
+            a[prev+1] = a[prev]
+            prev--;
+
         }
-        let temp = a[i]
-        a[i] = a[min]
-        a[min] = temp
+        a[prev+1] = curr
+
+
+     
+
     }
 
-    return arr
+return arr 
+
 }
 
-let arr = [7,1,5,4,3,2]
-
-let result = selectionSort(arr)
+let result = insertionsort(arr)
 console.log(result)
 
 
